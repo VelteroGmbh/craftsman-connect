@@ -1,0 +1,169 @@
+Erstelle eine moderne Premium-Handwerker-Website für „Andreas Goldberg Dachdeckerei“ aus Hamburg.
+
+Die Website soll Vertrauen, handwerkliche Qualität, regionale Nähe und professionelle Dacharbeiten vermitteln.
+
+WICHTIG:
+Die Marke soll bodenständig, ehrlich und hochwertig wirken.
+KEINE typische aggressive Agentur-Optik.
+KEINE überladenen Animationen.
+KEINE generischen Stock-Business-Layouts.
+
+## Ziel
+Mehr:
+- Telefonanrufe
+- Angebotsanfragen
+- lokale Sichtbarkeit in Hamburg
+
+## Zielgruppe
+- Privatkunden
+- Hausbesitzer
+- Hausverwaltungen
+- kleinere Gewerbekunden
+
+## Leistungen
+- Dacheindeckung
+- Dachsanierung
+- Dachreparatur
+- Dachfenster
+- Dachausbau
+
+## Stil / Branding
+Die Marke soll:
+- regional
+- zuverlässig
+- persönlich
+- kompetent
+- hochwertig
+wirken.
+
+Designsprache:
+- moderne Handwerksmarke
+- clean
+- vertrauenswürdig
+- starke Lesbarkeit
+- große Bilder
+- viel Weißraum
+- dunkle Kontrastflächen
+- dezente Akzentfarbe aus Dach-/Handwerksbereich
+
+## Farbwelt
+Primär:
+- Anthrazit
+- Weiß
+- Dunkelgrau
+
+Akzent:
+- Kupfer / Ziegelrot / gedecktes Orange
+
+## Typografie
+- kräftige Headlines
+- moderne Sans-Serif
+- sehr gut lesbar auf Mobile
+
+## Technische Anforderungen
+- Next.js
+- Tailwind CSS
+- komponentenbasiert
+- SEO-freundlich
+- responsive
+- mobile-first
+- schnelle Ladezeiten
+
+## Wichtige UX-Regeln
+- Sticky Mobile CTA unten:
+  - „Jetzt anrufen“
+  - „Angebot anfragen“
+
+- Telefonnummer immer sichtbar
+- Große CTA-Bereiche
+- Kurze verständliche Texte
+- Vertrauen vor Verkauf
+
+## Seitenstruktur
+1. Startseite
+2. Leistungen
+3. Über uns
+4. Referenzen
+5. Kontakt
+6. Impressum
+7. Datenschutz
+
+## Startseite Struktur
+
+### Hero
+Großes Dachbild.
+Headline:
+„Ihr Dach in den richtigen Händen.“
+
+Subheadline:
+„Andreas Goldberg Dachdeckerei – zuverlässige Dacharbeiten in Hamburg.“
+
+Buttons:
+- Jetzt anrufen
+- Angebot anfragen
+
+### Vertrauenssektion
+3–4 Vorteile mit Icons:
+- Persönliche Betreuung
+- Zuverlässige Ausführung
+- Fachgerechte Arbeiten
+- Regionale Erfahrung
+
+### Leistungen
+Grid mit allen Leistungen.
+
+### Referenzen
+Große Projektbilder.
+Hover-Effekt dezent.
+
+### Über uns Teaser
+Kurzer persönlicher Abschnitt über den Betrieb.
+
+### CTA-Bereich
+Große Kontaktfläche mit Telefonnummer.
+
+## Komponenten
+Erstelle wiederverwendbare Komponenten für:
+- Header
+- Hero
+- CTA Section
+- Leistungen Grid
+- Referenzen Grid
+- Testimonial Card
+- Kontaktformular
+- Footer
+
+## SEO
+Optimiere für:
+- Dachdecker Hamburg
+- Dachsanierung Hamburg
+- Dachreparatur Hamburg
+- Dachfenster Hamburg
+
+Nutze:
+- saubere H1/H2 Struktur
+- Meta Titles
+- Meta Descriptions
+- LocalBusiness Schema
+
+## Content-Stil
+Texte sollen:
+- direkt
+- professionell
+- verständlich
+- ehrlich
+sein.
+
+KEIN Marketing-Blabla.
+KEINE Buzzwords.
+KEINE künstliche Übertreibung.
+
+## Bilder
+Nutze Platzhalter für:
+- echte Dacharbeiten
+- Handwerker auf Dächern
+- Dachsanierung
+- Dachfenster
+- Vorher/Nachher-Projekte
+
+Layout soll hochwertig und real wirken.
